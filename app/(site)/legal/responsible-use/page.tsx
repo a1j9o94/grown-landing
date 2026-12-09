@@ -41,7 +41,7 @@ export default function ResponsibleUsePage() {
             </p>
             <ul className="mt-4 list-disc space-y-2 pl-6">
               <li>
-                Each sachet is one 10mg serving. If you are new to THC or unsure about 10mg, skip it until you are comfortable. Do not split or combine sachets until the label says how
+                If you're unsure, start with half a sachet
               </li>
               <li>Wait before consuming more and follow the product label</li>
               <li>
