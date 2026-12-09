@@ -56,13 +56,13 @@ export default function ResponsibleUsePage() {
                 <h3 className="font-semibold text-[#0D0D0D]">
                   Grown Cajun Seasoning
                 </h3>
-                <p className="mt-2 text-sm">5mg THC per sachet</p>
+                <p className="mt-2 text-sm">10mg THC per sachet</p>
               </div>
               <div className="rounded-xl border border-[#0D0D0D]/10 p-4">
                 <h3 className="font-semibold text-[#0D0D0D]">
                   Grown Chili-Lime Seasoning
                 </h3>
-                <p className="mt-2 text-sm">5mg THC per sachet</p>
+                <p className="mt-2 text-sm">10mg THC per sachet</p>
               </div>
             </div>
             <p className="mt-4">

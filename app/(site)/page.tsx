@@ -95,7 +95,7 @@ export default function HomePage() {
 
             <p className="mt-8 text-lg leading-relaxed text-[#0d0d0d]/80">
               THC-infused Cajun seasoning and chili-lime seasoning in
-              single-serve sachets. 5mg each, designed for dinner parties, not
+              single-serve sachets. 10mg each, designed for dinner parties, not
               dorm rooms.
             </p>
 
@@ -172,7 +172,7 @@ export default function HomePage() {
             <ul className="mt-6 space-y-3 text-sm text-[#0d0d0d]/80">
               <li className="flex items-center gap-3">
                 <CheckIcon color="#7A1F2B" />{" "}
-                <span className="font-medium">5mg THC</span> target per sachet
+                <span className="font-medium">10mg THC</span> target per sachet
               </li>
               <li className="flex items-center gap-3">
                 <CheckIcon color="#7A1F2B" /> Single-serve, no measuring
@@ -212,7 +212,7 @@ export default function HomePage() {
             <ul className="mt-6 space-y-3 text-sm text-[#0d0d0d]/80">
               <li className="flex items-center gap-3">
                 <CheckIcon color="#e65c00" />{" "}
-                <span className="font-medium">5mg THC</span> target per sachet
+                <span className="font-medium">10mg THC</span> target per sachet
               </li>
               <li className="flex items-center gap-3">
                 <CheckIcon color="#e65c00" /> Single-serve, no measuring
@@ -235,7 +235,7 @@ export default function HomePage() {
           <br className="hidden md:block" /> One sachet per plate.
         </h2>
         <div className="mt-16 grid grid-cols-2 gap-10 md:grid-cols-4">
-          <Feature label="Dosage Control" desc="Planned at 5mg per sachet." />
+          <Feature label="Dosage Control" desc="Planned at 10mg per sachet." />
           <Feature label="Kitchen Ready" desc="Made for real cooking." />
           <Feature label="Dinner Ready" desc="Designed to be shared." />
           <Feature label="Single Serve" desc="One sachet, one serving." />

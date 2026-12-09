@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | Grown",
   },
   description:
-    "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 5mg sachets. Designed for dinner parties, not dorm rooms. Launching in Illinois.",
+    "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 10mg sachets. Designed for dinner parties, not dorm rooms. Launching in Illinois.",
   keywords: [
     "THC Cajun seasoning",
     "THC chili-lime seasoning",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     siteName: "Grown",
     title: "Grown | THC-Infused Cajun Seasoning & Chili-Lime",
     description:
-      "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 5mg sachets. Designed for dinner parties, not dorm rooms.",
+      "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 10mg sachets. Designed for dinner parties, not dorm rooms.",
     images: [
       {
         url: "/og-image.jpg",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Grown | THC-Infused Cajun Seasoning & Chili-Lime",
     description:
-      "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 5mg sachets. Designed for dinner parties, not dorm rooms.",
+      "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 10mg sachets. Designed for dinner parties, not dorm rooms.",
     images: ["/og-image.jpg"],
   },
   verification: {
