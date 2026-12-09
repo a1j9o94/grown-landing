@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Products | Grown",
   description:
-    "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 5mg sachets. Pantry staples for dinner parties, not dorm rooms.",
+    "THC-infused Cajun seasoning and chili-lime seasoning in single-serve 10mg sachets. Pantry staples for dinner parties, not dorm rooms.",
 };
 
 function CheckIcon({ color = "#2e7d32" }: { color?: string }) {
@@ -37,7 +37,7 @@ export default function ProductsPage() {
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-lg text-[#0d0d0d]/70">
           Seasoning staples designed for dinner parties, not dorm rooms.
-          Single-serve sachets planned around a 5mg serving.
+          Single-serve sachets planned around a 10mg serving.
         </p>
       </div>
 
@@ -64,14 +64,14 @@ export default function ProductsPage() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#0d0d0d]/70">
               A working name for a savory Cajun-style seasoning. Made for
-              chicken, potatoes, vegetables, burgers and shrimp. Planned as a single-serve 5mg
+              chicken, potatoes, vegetables, burgers and shrimp. Planned as a single-serve 10mg
               sachet; formulation is still in development.
             </p>
             <ul className="mt-6 space-y-3 text-sm text-[#0d0d0d]/80">
               <li className="flex items-center gap-3">
                 <CheckIcon color="#7A1F2B" />
                 <span>
-                  <span className="font-medium">5mg THC</span> target per sachet
+                  <span className="font-medium">10mg THC</span> target per sachet
                 </span>
               </li>
               <li className="flex items-center gap-3">
@@ -133,7 +133,7 @@ export default function ProductsPage() {
               <li className="flex items-center gap-3">
                 <CheckIcon color="#e65c00" />
                 <span>
-                  <span className="font-medium">5mg THC</span> target per sachet
+                  <span className="font-medium">10mg THC</span> target per sachet
                 </span>
               </li>
               <li className="flex items-center gap-3">

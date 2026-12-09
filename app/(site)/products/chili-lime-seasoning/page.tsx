@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "THC Chili-Lime Seasoning | Grown",
   description:
-    "Heat, citrus, and a little mischief in single-serve sachets. 5mg THC per sachet, sold in 5-packs. Made for rims, elote, fruit, and the grill.",
+    "Heat, citrus, and a little mischief in single-serve sachets. 10mg THC per sachet, sold in 5-packs. Made for rims, elote, fruit, and the grill.",
 };
 
 function CheckIcon() {
@@ -65,7 +65,7 @@ export default function ChiliLimeSeasoningPage() {
           <div className="mt-8 grid grid-cols-3 gap-4 rounded-2xl bg-white/50 p-6">
             <div className="text-center">
               <div className="serif text-2xl font-semibold text-[#0D0D0D]">
-                5mg
+                10mg
               </div>
               <div className="mt-1 text-xs text-[#0D0D0D]/60">
                 THC per sachet (target)
@@ -106,10 +106,10 @@ export default function ChiliLimeSeasoningPage() {
               <CheckIcon />
               <div>
                 <span className="font-medium text-[#0D0D0D]">
-                  5mg THC target per sachet
+                  10mg THC target per sachet
                 </span>
                 <p className="mt-1 text-sm text-[#0D0D0D]/60">
-                  Designed as one planned 5mg serving. Final formulation and fill are still in development
+                  Designed as one planned 10mg serving. Final formulation and fill are still in development
                 </p>
               </div>
             </li>

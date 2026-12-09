@@ -86,7 +86,7 @@ export default function TestingQualityPage() {
             Dosing Goal
           </h3>
           <p className="mt-3 text-[#0D0D0D]/70">
-            Each sachet is designed around a 5mg THC serving. Final formulation
+            Each sachet is designed around a 10mg THC serving. Final formulation
             and fill will be confirmed with our manufacturer and lab results.
           </p>
         </div>
