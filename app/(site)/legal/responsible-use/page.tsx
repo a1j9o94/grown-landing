@@ -40,7 +40,9 @@ export default function ResponsibleUsePage() {
               expect. Final timing guidance will follow the product label.
             </p>
             <ul className="mt-4 list-disc space-y-2 pl-6">
-              <li>Start with a low dose (5mg or less for new users)</li>
+              <li>
+                Each sachet is one 10mg serving. If you are new to THC or unsure about 10mg, skip it until you are comfortable. Do not split or combine sachets until the label says how
+              </li>
               <li>Wait before consuming more and follow the product label</li>
               <li>
                 Effects can last several hours; plan accordingly
